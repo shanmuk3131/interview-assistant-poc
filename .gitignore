@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Vector DB / RAG files
+*.pkl
+*.index
+data/
+
+# Models
+models/
+*.bin
+*.pt
+
+# IDE
+.idea/
+.vscode/
