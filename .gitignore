@@ -6,15 +6,13 @@ __pycache__/
 .venv/
 venv/
 
-# Vector DB / RAG files
+# Vector DB / Runtime Files
 *.pkl
 *.index
-data/
-
-# Models
-models/
 *.bin
-*.pt
+
+# Data PDFs (optional — recommended to ignore large PDFs)
+data/*.pdf
 
 # IDE
 .idea/
