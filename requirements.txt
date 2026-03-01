@@ -1,0 +1,8 @@
+fastapi==0.110.0
+uvicorn[standard]==0.27.1
+faiss-cpu==1.7.4
+sentence-transformers==2.6.1
+pypdf==4.1.0
+numpy==1.26.4
+ollama==0.1.8
+langchain==0.1.14
